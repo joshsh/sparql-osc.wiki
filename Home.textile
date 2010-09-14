@@ -36,7 +36,7 @@ So, what if Semantic Web events could trigger OSC messages?  For the microbloggi
 
 bc. /sparql-osc/test/geotweets 2.916667 51.233333 "BE" "Wondering how I got here."
 
-Depending on the type (and volume) of data available, we control OSC-enabled software and hardware in ways which take advantage of the expressive power of SPARQL and the ever-expanding "cloud":http://linkeddata.org/ of machine-friendly knowledge on the Web.
+Depending on the kind of data available, we can control OSC-enabled software and hardware in ways which take advantage of the expressive power of SPARQL and the ever-expanding "cloud":http://linkeddata.org/ of machine-friendly knowledge on the Web.
 
 h2. SPARQL-OSC
 
@@ -61,7 +61,7 @@ Once a mapping has been registered with the listener, downstream OSC clients wil
 
 h2. A Java implementation
 
-The source code available here on GitHub uses "OpenRDF":http://www.openrdf.org/ and "JavaOSC":http://www.illposed.com/software/javaosc.html for an extensible implementation of the above.  At present, there is just one kind of listener, which simulates a continuous SPARQL query engine by polling a triple store at regular intervals.  E.g.
+The source code available here on GitHub uses "OpenRDF":http://www.openrdf.org/ and "JavaOSC":http://www.illposed.com/software/javaosc.html for an extensible implementation of the above.  At present, there is just one kind of listener, which simulates a continuous SPARQL query engine by polling a triple store at regular intervals.  Here is a usage example:
 
 bc. // Instantiate a listener
 SparqlOscListener l = new PollingSparqlOscListener(store.getSail(), 10000);
