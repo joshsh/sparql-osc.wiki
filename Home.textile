@@ -46,5 +46,11 @@ It's actually very easy to translate SPARQL results to OSC messages.  All we nee
 
 fn1. URIs, plain literals, and typed literals with data types not otherwise mentioned can also be mapped to OSC-string.
 
+Making an RDF stream into an OSC stream can proceed in as little as two steps:
+# Instantiate a *listener* to evaluate SPARQL queries against an RDF data source and generate OSC messages
+# Register a SPARQL-to-OSC *mapping* with the listener, including:
+** the SPARQL *query*
+** the *arguments* definition
+** a *network address*, *port*, and OSC *address pattern* for the recipient(s) of the message
 
-And send out OSC messages is as close to real-time as the querying mechanism allows.
+Downstream OSC clients receive generated messages in as close to real-time as the SPARQL query mechanism allows.
