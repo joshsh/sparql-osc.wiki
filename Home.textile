@@ -36,4 +36,15 @@ bc. /sparql-osc/test/geotweets 2.916667 51.233333 "BE" "Wondering how I got here
 
 h2. SPARQL-OSC
 
+It's actually very easy to translate SPARQL results to OSC messages.  All we need is an address pattern as well as a simple mapping of SPARQL variables to abstract OSC arguments, including the names of the variables, the data types of the arguments, and the order of arguments.  OSC's atomic data types are compatible with a subset of the "XML Schema datatypes":http://www.w3.org/TR/xmlschema-2/:
+
+|_. OSC data type|_. XML Schema types|
+|int32|xsd:integer and its derivatives|
+|float32|xsd:float, xsd:double|
+|OSC-string|xsd:string ^(1)^|
+|OSC-blob|xsd:string|
+
+fn1. URIs, plain literals, and typed literals with data types not otherwise mentioned can also be mapped to OSC-string.
+
+
 And send out OSC messages is as close to real-time as the querying mechanism allows.
