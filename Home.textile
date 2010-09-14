@@ -1,4 +1,4 @@
-Welcome to SPARQL-OSC, a simple multimedia messaging extension for the Semantic Web.
+Welcome to SPARQL-OSC, a simple multimedia messaging extension for the Semantic Web.  Read on for a description of the protocol and the reference implementation.
 
 h2. SPARQL
 
