@@ -84,3 +84,13 @@ m.addVariable("country", OscType.STRING);
 m.addVariable("content", OscType.STRING);
 // Register the mapping
 l.register(m);
+
+If you use "Maven":http://maven.apache.org/, you can import SPARQL-OSC like so:
+
+bc. <dependency>
+    <groupId>net.fortytwo</groupId>
+    <artifactId>sparql-osc</artifactId>
+    <version>0.1</version>
+</dependency>
+
+Please see the "API documentation":http://fortytwo.net/projects/sparql-osc/api/ for more details.
